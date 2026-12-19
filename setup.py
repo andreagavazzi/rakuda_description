@@ -22,13 +22,13 @@ setup(
         (os.path.join('share', package_name, 'meshes', 'collision'),
             glob('meshes/collision/*')),
 
-        (os.path.join('share', package_name, 'config'), glob('config/*'))
+        (os.path.join('share', package_name, 'rviz'), glob('rviz/*.rviz'))
     ],
 
     install_requires=['setuptools'],
     zip_safe=False,
-    maintainer='author',
-    maintainer_email='todo@todo.com',
+    maintainer='Andrea Gavazzi',
+    maintainer_email='andrea.gavazzi@me.comm',
     description='The ' + package_name + ' package',
     license='TODO: License declaration',
     tests_require=['pytest'],
