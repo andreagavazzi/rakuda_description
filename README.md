@@ -6,7 +6,7 @@ It contains the URDF/Xacro definitions, kinematic tree, inertial parameters and 
 The package is designed as the single source of truth for the mechanical structure of Rakuda, supporting dual 7-DOF arms, torso, head and sensor mounts, and is meant to be reused by control, perception and simulation packages across the project.
 
 
-<img src="rviz2.png" alt="Description" height="300"> <img src="rviz1.png" alt="Description" height="300">
+<img src="rviz.png" alt="Rakuda in RViz" height="300">
 
 ---
 
