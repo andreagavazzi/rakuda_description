@@ -296,7 +296,7 @@ Visualization Manager:
       Value: true
   Enabled: true
   Global Options:
-    Background Color: 119; 118; 123
+    Background Color: 48; 48; 48
     Fixed Frame: base_link
     Frame Rate: 30
   Name: root
@@ -340,16 +340,16 @@ Visualization Manager:
   Views:
     Current:
       Class: rviz_default_plugins/Orbit
-      Distance: 1.4292339086532593
+      Distance: 1.2396146059036255
       Enable Stereo Rendering:
         Stereo Eye Separation: 0.05999999865889549
         Stereo Focal Distance: 1
         Swap Stereo Eyes: false
         Value: false
       Focal Point:
-        X: 0.05738573521375656
-        Y: 0.2224615216255188
-        Z: 0.20746326446533203
+        X: 0.022534221410751343
+        Y: 0.20639392733573914
+        Z: 0.26491475105285645
       Focal Shape Fixed Size: true
       Focal Shape Size: 0.05000000074505806
       Invert Z Axis: false
