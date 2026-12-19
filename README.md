@@ -22,7 +22,7 @@ The package is designed as the single source of truth for the mechanical structu
 
 ## Dependencies
 
-This package assumes a working ROS 2 environment (e.g. Humble or later) with the usual desktop tools installed.
+This package targets **ROS 2 Jazzy** with the usual desktop tools installed.
 
 Runtime dependencies include:
 
@@ -30,15 +30,16 @@ Runtime dependencies include:
 - `robot_state_publisher`
 - `joint_state_publisher` and/or `joint_state_publisher_gui`
 - `rviz2`
-
-Make sure `OrbbecSDK_ROS2` is built and sourced in the same workspace, or available in your ROS 2 environment.
+- `hardware_interface` (provides `mock_components/GenericSystem`)
+- `dynamixel_hardware_interface` (real hardware)
 
 ---
 
 ## Package layout
 
 - `urdf/`
-  - Main robot description (`rakuda.xacro`)
+  - `rakuda.urdf.xacro` – main robot description
+  - `rakuda.ros2_control.xacro` – ros2_control / Dynamixel hardware configuration
 - `meshes/`
   - `visual/` – high-resolution .dae meshes used for visualization
   - `collision/` – simplified .stl meshes used for collision checking and physics
@@ -80,14 +81,25 @@ source install/setup.bash
 To visualize Rakuda in RViz2:
 
 ```bash
-ros2 launch rakuda_description display.launch.py demo:='true' rviz:='true'
+ros2 launch rakuda_description description.launch.py demo:=true rviz:=true
 ```
 
 This will start:
 
 - `robot_state_publisher` with the full Rakuda URDF
-- `joint_state_publisher_gui` (by default) to interactively move joints
+- `joint_state_publisher_gui` (only with `demo:=true`) to interactively move joints
 - `rviz2` with the preconfigured `display.rviz` layout
+
+Launch arguments:
+
+| Argument | Default | Description |
+|---|---|---|
+| `rviz` | `false` | Start RViz2 with `rviz/display.rviz` |
+| `demo` | `false` | Start `joint_state_publisher_gui` |
+| `use_mock_hardware` | `false` | Use `mock_components/GenericSystem` instead of the Dynamixel hardware in the `<ros2_control>` tag |
+
+This launch file is the single source of `/robot_description` for the whole stack:
+on Jazzy, `ros2_control_node` (in `rakuda_control`) reads the URDF from that topic.
 
 
 ---

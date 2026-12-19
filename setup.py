@@ -14,7 +14,7 @@ setup(
             ['resource/' + package_name]),
         ('share/' + package_name, ['package.xml']),
         (os.path.join('share', package_name, 'launch'), glob('launch/*.launch.py')),
-        (os.path.join('share', package_name, 'urdf'), glob('urdf/*')),
+        (os.path.join('share', package_name, 'urdf'), glob('urdf/*.xacro')),
 
         # Meshes: separo visual e collision
         (os.path.join('share', package_name, 'meshes', 'visual'),
@@ -28,8 +28,9 @@ setup(
     install_requires=['setuptools'],
     zip_safe=False,
     maintainer='Andrea Gavazzi',
-    maintainer_email='andrea.gavazzi@me.comm',
-    description='The ' + package_name + ' package',
+    maintainer_email='andrea.gavazzi@me.com',
+    description='URDF/Xacro description, meshes and ros2_control configuration '
+                'of the Rakuda humanoid robot.',
     license='Apache-2.0',
     tests_require=['pytest'],
     entry_points={

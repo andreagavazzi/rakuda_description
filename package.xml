@@ -1,11 +1,11 @@
 <?xml version="1.0"?>
 <?xml-model href="http://download.ros.org/schema/package_format3.xsd" schematypens="http://www.w3.org/2001/XMLSchema"?>
 <package format="3">
-<name>rakuda_description</name>
-  <version>0.0.0</version>
-<description>rakuda_description package</description>
-  <maintainer email="todo@todo.com">author</maintainer>
-  <license>TODO: License declaration</license>
+  <name>rakuda_description</name>
+  <version>1.0.0</version>
+  <description>URDF/Xacro description, meshes and ros2_control configuration of the Rakuda humanoid robot.</description>
+  <maintainer email="andrea.gavazzi@me.com">Andrea Gavazzi</maintainer>
+  <license>Apache-2.0</license>
 
   <!-- Launch / visualizzazione -->
   <exec_depend>launch</exec_depend>
