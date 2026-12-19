@@ -6,7 +6,7 @@ package_name = 'rakuda_description'
 
 setup(
     name=package_name,
-    version='0.0.0',
+    version='1.0.0',
     packages=[package_name],
 
     data_files=[
@@ -30,7 +30,7 @@ setup(
     maintainer='Andrea Gavazzi',
     maintainer_email='andrea.gavazzi@me.comm',
     description='The ' + package_name + ' package',
-    license='TODO: License declaration',
+    license='Apache-2.0',
     tests_require=['pytest'],
     entry_points={
         'console_scripts': [

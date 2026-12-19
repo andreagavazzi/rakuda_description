@@ -5,7 +5,6 @@
 <xacro:arg name="use_mock_hardware" default="false"/>
 <xacro:arg name="mock_sensor_commands" default="false"/>
 
-<xacro:include filename="$(find rakuda_description)/urdf/materials.xacro" />
 <xacro:include filename="$(find rakuda_description)/urdf/rakuda.ros2_control.xacro" />
 
 

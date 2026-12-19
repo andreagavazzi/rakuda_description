@@ -7,13 +7,18 @@
   <maintainer email="todo@todo.com">author</maintainer>
   <license>TODO: License declaration</license>
 
+  <!-- Launch / visualizzazione -->
   <exec_depend>launch</exec_depend>
   <exec_depend>launch_ros</exec_depend>
-  <depend>xacro</depend>
-  <depend>rviz2</depend>
-  <depend>robot_state_publisher</depend>
-  <depend>joint_state_publisher</depend>
-  <depend>joint_state_publisher_gui</depend>
+  <exec_depend>xacro</exec_depend>
+  <exec_depend>robot_state_publisher</exec_depend>
+  <exec_depend>joint_state_publisher</exec_depend>
+  <exec_depend>joint_state_publisher_gui</exec_depend>
+  <exec_depend>rviz2</exec_depend>
+
+  <!-- Plugin referenziati nel tag <ros2_control> dell'URDF -->
+  <exec_depend>hardware_interface</exec_depend>  <!-- mock_components/GenericSystem -->
+  <exec_depend>dynamixel_hardware_interface</exec_depend>
 
   <test_depend>ament_lint_auto</test_depend>
   <test_depend>ament_lint_common</test_depend>
