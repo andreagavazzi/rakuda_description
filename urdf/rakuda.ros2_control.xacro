@@ -254,7 +254,7 @@
         <state_interface name="Present Velocity"/>
         <!--<state_interface name="Present Current"/> -->
         <param name="Operating Mode">3</param>
-        <param name="Profile Velocity">360</param>
+        <param name="Profile Velocity">200</param>
         <param name="Profile Acceleration">180</param>
         <param name="Position P Gain">800</param>
         <param name="Position I Gain">100</param>
@@ -272,7 +272,7 @@
         <state_interface name="Present Velocity"/>
         <!--<state_interface name="Present Current"/> -->
         <param name="Operating Mode">3</param>
-        <param name="Profile Velocity">360</param>
+        <param name="Profile Velocity">200</param>
         <param name="Profile Acceleration">180</param>
         <param name="Position P Gain">800</param>
         <param name="Position I Gain">100</param>
