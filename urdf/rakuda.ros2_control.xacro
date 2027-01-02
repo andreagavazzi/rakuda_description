@@ -31,7 +31,7 @@
   NON riordinare i blocchi gpio senza aggiornare anche la tabella sopra.
 
   NOTA: Present Current è commentato intenzionalmente su tutti i motori
-  tranne dxl1 (torso). Sarà abilitato in futuro per la gravity compensation.
+  tranne dxl1 (torso) e le due pinze (ID 17, 27). Sarà abilitato in futuro per la gravity compensation.
 
   Drive Mode: 0 = normale (CW), 1 = invertito (CCW)
   -->
@@ -398,13 +398,15 @@
         <command_interface name="Goal Position"/>
         <state_interface name="Present Position"/>
         <state_interface name="Present Velocity"/>
-        <!--<state_interface name="Present Current"/> -->
-        <param name="Operating Mode">3</param>
+        <state_interface name="Present Current"/>
+        <!-- XC330-T288: posizione con limite di corrente (pinza + pulsante) -->
+        <param name="Operating Mode">5</param>
+        <param name="Current Limit">400</param>
         <param name="Profile Velocity">100</param>
         <param name="Profile Acceleration">40</param>
-        <param name="Position P Gain">800</param>
-        <param name="Position I Gain">100</param>
-        <param name="Position D Gain">100</param>
+        <param name="Position P Gain">400</param>
+        <param name="Position I Gain">0</param>
+        <param name="Position D Gain">0</param>
         <param name="Return Delay Time">0</param>
         <param name="Drive Mode">0</param>
       </gpio>
@@ -526,13 +528,15 @@
         <command_interface name="Goal Position"/>
         <state_interface name="Present Position"/>
         <state_interface name="Present Velocity"/>
-        <!--<state_interface name="Present Current"/> -->
-        <param name="Operating Mode">3</param>
+        <state_interface name="Present Current"/>
+        <!-- XC330-T288: posizione con limite di corrente (pinza + pulsante) -->
+        <param name="Operating Mode">5</param>
+        <param name="Current Limit">400</param>
         <param name="Profile Velocity">100</param>
         <param name="Profile Acceleration">40</param>
-        <param name="Position P Gain">800</param>
-        <param name="Position I Gain">100</param>
-        <param name="Position D Gain">100</param>
+        <param name="Position P Gain">400</param>
+        <param name="Position I Gain">0</param>
+        <param name="Position D Gain">0</param>
         <param name="Return Delay Time">0</param>
         <param name="Drive Mode">0</param>
       </gpio>
