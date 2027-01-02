@@ -278,7 +278,7 @@
         <param name="Position I Gain">100</param>
         <param name="Position D Gain">100</param>
         <param name="Return Delay Time">0</param>
-        <param name="Drive Mode">1</param>
+        <param name="Drive Mode">0</param>
       </gpio>
 
 <!--LEFT ARM -->
